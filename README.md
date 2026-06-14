@@ -19,7 +19,7 @@ without PyTorch or TensorFlow.
 MNIST handwritten digits dataset
 
 ## Results
-Test Accuracy: XX.XX%
+Test Accuracy: 98.07%
 
 ## Visualizations
 - Loss Curve
